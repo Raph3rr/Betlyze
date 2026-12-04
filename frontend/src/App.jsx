@@ -16,7 +16,7 @@ function AppContent() {
   useEffect(() => {
     document.documentElement.dataset.theme = "dark";
     const themeColor = document.querySelector('meta[name="theme-color"]');
-    if (themeColor) themeColor.content = "#17111f";
+    if (themeColor) themeColor.content = "#211B2D";
   }, []);
 
   const maintenanceMode = import.meta.env.VITE_MAINTENANCE_MODE === "true";
