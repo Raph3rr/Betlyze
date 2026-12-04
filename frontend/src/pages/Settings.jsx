@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { api } from '../api'
 import { useAuth } from '../AuthContext'
 import PasswordInput from '../components/PasswordInput'
+import InstallApp from '../components/InstallApp'
 
 const field = 'w-full rounded-lg border border-line bg-panel px-4 py-3 outline-none focus:border-brand'
 
@@ -39,6 +40,7 @@ export default function Settings() {
           <Link to="/login" className="rounded-lg bg-brand-deep px-5 py-2.5 text-sm font-bold text-white hover:bg-brand">Log in</Link>
           <Link to="/signup" className="rounded-lg border border-line px-5 py-2.5 text-sm font-semibold hover:border-brand">Sign up</Link>
         </div>
+        <InstallApp />
       </div>
     )
   }
@@ -62,6 +64,8 @@ export default function Settings() {
   return (
     <div className="mx-auto max-w-2xl">
       <h1 className="font-display text-3xl font-bold sm:text-4xl">Settings</h1>
+
+      <InstallApp />
 
       <Section title="Account">
         <Row label="Username" value={user.username} />

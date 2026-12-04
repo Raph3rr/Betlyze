@@ -1,44 +1,45 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #020713;
-  --color-panel: #08111f;
-  --color-line: #16233d;
-  --color-brand: #0183fd;
-  --color-brand-soft: #25b1fe;
-  --color-brand-deep: #0060fd;
-  --color-paper: #ffffff;
+  --color-ink: #17111f;
+  --color-panel: #241a30;
+  --color-line: #44304f;
+  --color-brand: #ff784f;
+  --color-brand-soft: #ffc857;
+  --color-brand-deep: #e95432;
+  --color-paper: #faf7f2;
   --font-display: "Bricolage Grotesque", sans-serif;
   --font-body: "Manrope", sans-serif;
 }
 
-:root[data-theme="dark"] {
-  color-scheme: dark;
-}
-
-:root[data-theme="light"] {
-  color-scheme: light;
-  --color-ink: #eaf0f6;
-  --color-panel: #f3f6fa;
-  --color-line: #cbd6e2;
-  --color-brand: #006dbb;
-  --color-brand-soft: #087f9f;
-  --color-brand-deep: #0756a8;
-  --color-paper: #172b42;
-}
-
+:root { color-scheme: dark; }
+html, body, #root { min-height: 100%; }
 body {
   background: var(--color-ink);
   color: var(--color-paper);
   font-family: var(--font-body);
-  transition: background-color 180ms ease, color 180ms ease;
+  background-image: radial-gradient(ellipse at 85% 0%, rgba(111, 54, 112, .16), transparent 38%);
 }
 
-:root[data-theme="light"] .text-red-300 {
-  color: #b42318;
-}
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+::selection { background: rgba(255, 120, 79, .35); color: #fff; }
 
-:focus-visible {
-  outline: 2px solid var(--color-brand);
-  outline-offset: 2px;
+/* The stadium artwork is reserved for the Home hero, not repeated across sections. */
+.betlyze-sidebar {
+  background-color: #1c1427;
+  background-image:
+    radial-gradient(ellipse at 18% 12%, rgba(255, 120, 79, .16), transparent 38%),
+    linear-gradient(160deg, #21172d 0%, #17111f 68%, #100c18 100%);
 }
+.betlyze-hero {
+  background-color: #21172d;
+  background-image: linear-gradient(90deg, rgba(26, 17, 37, .96) 0%, rgba(26, 17, 37, .82) 48%, rgba(26, 17, 37, .24) 100%), url('/betlyze-stadium.jpg');
+  background-size: cover;
+  background-position: center 58%;
+}
+/* Page headers use a restrained colour treatment rather than reusing the hero image. */
+.betlyze-sport-card {
+  background-color: #261a32;
+  background-image: radial-gradient(ellipse at 88% 12%, rgba(255, 120, 79, .18), transparent 42%), linear-gradient(120deg, #261a32, #1d1528);
+}
+.betlyze-glow { box-shadow: 0 12px 36px rgba(0, 0, 0, .22), 0 0 28px rgba(255, 120, 79, .07); }
