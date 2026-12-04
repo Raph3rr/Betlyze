@@ -9,9 +9,9 @@ const field = 'w-full rounded-lg border border-line bg-panel px-4 py-3 outline-n
 
 function Section({ title, children }) {
   return (
-    <section className="mt-6 rounded-2xl border border-line bg-panel p-5 sm:p-6">
+    <section className="mt-8 border-t border-line pt-6 first:mt-6 first:border-0 first:pt-0">
       <h2 className="font-display text-xl font-bold">{title}</h2>
-      <div className="mt-4">{children}</div>
+      <div className="mt-3">{children}</div>
     </section>
   )
 }

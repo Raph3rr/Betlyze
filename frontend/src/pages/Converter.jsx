@@ -39,14 +39,14 @@ export default function Converter() {
 
   return (
     <div className="mx-auto max-w-2xl">
-      <div className="betlyze-sport-card betlyze-sport-card--converter mb-6 rounded-2xl border border-line p-6 sm:p-7">
+      <header>
         <p className="text-xs font-bold uppercase tracking-[.18em] text-brand-soft">Across bookmakers</p>
         <h1 className="mt-2 font-display text-3xl font-bold sm:text-4xl">Bet code converter</h1>
         <p className="mt-3 max-w-xl text-paper/75">Convert your booking code and carry your slip across supported bookmakers.</p>
-      </div>
-      <p className="mt-3 text-paper/70">
-        Convert a booking code from one bookie to another. Enter the code, choose the bookie it came from, choose the one you want to use, and we rebuild the slip there.
-      </p>
+        <p className="mt-3 max-w-2xl text-paper/70">
+          Convert a booking code from one bookie to another. Enter the code, choose the bookie it came from, choose the one you want to use, and we rebuild the slip there.
+        </p>
+      </header>
 
       {!loading && !user ? (
         <div className="mt-8 rounded-2xl border border-brand/40 bg-panel p-6">

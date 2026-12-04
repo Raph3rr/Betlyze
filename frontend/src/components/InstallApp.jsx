@@ -28,7 +28,7 @@ export default function InstallApp() {
   }
 
   return (
-    <section className="mt-6 rounded-2xl border border-line bg-panel p-5 sm:p-6">
+    <section className="mt-8 border-t border-line pt-6">
       <h2 className="font-display text-xl font-bold">Install Betlyze</h2>
       <p className="mt-2 text-sm text-paper/70">Add Betlyze to your device for quicker access from your home screen.</p>
       <div className="mt-4">
